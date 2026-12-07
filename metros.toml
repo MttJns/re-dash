@@ -6,8 +6,8 @@ term_years = 30
 
 # One hand-written line shown above the cards on every view. Rewrite it when the weekly data lands.
 [weekly]
-label = "11/20 Week Update"
-text = "The 30-year rate rose to 7.28% from 7.11%, its first increase after four weekly declines. Redfin's October data shows the metro cooling: homes sold fell to 2,173 from 2,468 and new listings to 2,995 from 3,252, while months of supply rose to 7.1 from 6.0 and median days on market reached 91. Zillow's October values were about flat (mid-tier Travis $456.9k → $457.4k; metro $409.0k), but Zillow again revised earlier months down about 1%, and metro rent eased to $1,584. October permits have not posted yet."
+label = "12/4 Week Update"
+text = "The 30-year rate held at 7.21% this week after easing from 7.28% the week before. October permits posted: multifamily fell back to 931 units from September's spike of 2,212, and single-family slipped to 1,004 from 1,045. Redfin and Zillow have not released November figures yet, so sales, values and rents are unchanged from the 11/20 update."
 
 [[metro]]
 id = "austin-tx"
